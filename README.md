@@ -16,3 +16,16 @@
 <p align="center">
     <img src="assets/fig1_teaser.svg" width="90%" alt="Overview">
 </p>
+
+## Cite this work
+
+A. Kulkarni, T.-W. Weng, V. Narayanaswamy, S. Liu, W. A. Sakla, K. Thopalli, [Interpretable and Steerable Concept Bottleneck Sparse Autoencoders](https://arxiv.org/abs/2512.10805), CVPR 2026
+
+```
+@inproceedings{kulkarni2026interpretable
+    title={Interpretable and Steerable Concept Bottleneck Sparse Autoencoders},
+    author={Kulkarni, Akshay and Weng, Tsui-Wei and Narayanaswamy, Vivek and Liu, Shusen and Sakla, Wesam and Thopalli, Kowshik},
+    booktitle={IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+    year={2026},
+}
+```
